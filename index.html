@@ -340,6 +340,10 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
     .interests span { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
     .interests em { font-style: normal; white-space: nowrap; }
     .interests i { font-style: normal; color: var(--accent); margin: 0 8px; }
+    .proj ul.mini { margin: 4px 0 14px; padding-left: 18px; font-size: 15px; line-height: 1.6; max-width: 64ch; }
+    .proj ul.mini li { margin: 0 0 4px; }
+    .proj .pics + p.desc { margin-top: 24px; }
+    .poster-ko { font-size: 12.5px; color: var(--muted); margin: -24px 0 36px; }
     .aside { margin: 56px 0 0; padding-top: 18px; border-top: 1px solid rgba(0,0,0,.12); color: #5b6470; font-size: 14.5px; line-height: 1.65; max-width: 64ch; }
     .proj .pics img.fit { object-fit: contain; background: #fff; }
     .aside p { margin: 0; }
@@ -409,7 +413,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
   <main>
     <section class="view" id="view-home" data-view="home" aria-label="Home">
       <h1>Helping teachers read what student work <span class="mark">really shows</span>.</h1>
-      <p class="home-bio">I'm Dayoung (Leah) Kim. I teach sixth grade at Namdaegu Elementary School in Daegu and study how AI can help teachers interpret students' work: what it supports, what it doesn't, and what to ask next.</p>
+      <p class="home-bio">I'm Dayoung (Leah) Kim. I teach sixth grade at Namdaegu Elementary School in Daegu and study how AI can help teachers interpret students' work without making the judgment for them.</p>
       <p class="interests"><span>Research interests</span><em>human–AI collaboration in teaching</em><i>·</i><em>teachers' interpretation of student work</em><i>·</i><em>formative assessment and learning analytics</em><i>·</i><em>physical computing and maker learning</em></p>
       <figure class="case" aria-labelledby="case-cap">
         <p class="case-label" id="case-cap">One student, two artifacts, two readings</p>
@@ -456,6 +460,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         <div class="aside-pics">
           <figure><img src="o_krumlov.jpg" alt="Dayoung on a terrace overlooking the red roofs and castle tower of Český Krumlov" loading="lazy"><figcaption>Český Krumlov, Czech Republic</figcaption></figure>
           <figure><img src="o_ballet.jpg" alt="Dayoung at the barre in a ballet studio" loading="lazy"><figcaption>Ballet class</figcaption></figure>
+          <figure><img src="o_piano.jpg" alt="Dayoung smiling at a digital piano in her classroom" loading="lazy"><figcaption>Piano time with my first graders</figcaption></figure>
         </div>
       </div>
     </section>
@@ -526,13 +531,22 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
 
     <section class="view" id="view-publications" data-view="publications" aria-label="Publications" hidden>
       <h2 class="view-title">Publications &amp; presentations</h2>
-      <p class="lead2">All papers are written in Korean.</p>
+      <p class="lead2">All papers are written in Korean. Two posters are shown here in English translation.</p>
       <div class="posters">
+        <a class="poster" href="p_aievid_en.jpg" target="_blank" rel="noopener">
+          <img src="p_aievid_en_thumb.jpg" alt="Poster: Exploring a generative AI-based framework for interpreting learning evidence" loading="lazy">
+          <span class="poster-meta"><b>AI and the evidence in student work</b>Comparing a teacher-researcher, an external researcher, and generative AI on the same physical computing artifacts, and proposing a review procedure for formative assessment.<span class="poster-src">Summer Conference, KAIE · 2026 · English translation</span></span>
+        </a>
+        <a class="poster" href="p_pc_en.jpg" target="_blank" rel="noopener">
+          <img src="p_pc_en_thumb.jpg" alt="Poster: A concept-based inquiry physical computing program for creative problem solving" loading="lazy">
+          <span class="poster-meta"><b>Concept-based inquiry in physical computing</b>A 16-lesson program built on input–processing–output; treatment students scored 9.80 points higher in creative problem solving after adjusting for pretest scores.<span class="poster-src">From my M.Ed. thesis · 2026 · English translation</span></span>
+        </a>
         <a class="poster" href="p_corelab.jpg" target="_blank" rel="noopener">
           <img src="p_corelab_thumb.jpg" alt="Poster: Development of an abductive reasoning-based AI literacy education program" loading="lazy">
           <span class="poster-meta"><b>Abductive reasoning-based AI literacy</b>A 10-lesson program in which elementary students trace AI-related social issues back to how AI works, validated by expert review and a quasi-experiment.<span class="poster-src">CORE LAB Midterm Evaluation, KOFAC · 2026 · in Korean</span></span>
         </a>
       </div>
+      <p class="poster-ko">Korean originals: <a href="p_aievid.jpg" target="_blank" rel="noopener">AI and learning evidence</a> · <a href="p_pc.jpg" target="_blank" rel="noopener">Concept-based physical computing</a></p>
       <div class="works">
           <h4>Journal articles</h4>
           <ul>
@@ -565,7 +579,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
             <p>Giving feedback on open-ended work like this once took me two full days. That is the problem I want AI to help teachers with, without taking the reading away from them.</p>
           </div>
           <blockquote>
-            <p>"Teacher, you always say we're curious, but it's actually you who makes us inquisitive."</p>
+            <p>"Teacher, you always say we're curious, but you're the one who makes us curious."</p>
             <footer>A sixth grader, after the Minecraft city project</footer>
             <p class="margin-note">the reason I do this work</p>
           </blockquote>
@@ -576,30 +590,42 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         <li class="proj">
           <span class="tag">2026 · Grade 6 · Fall</span>
           <h3>Survive the Unknown:<br>Build a City for 100!</h3>
-          <p class="gist">Groups designed ways of life for climates and terrains they did not choose.</p>
           <p class="desc">Each group was dropped into a terrain and climate they did not choose. They studied how people around the world adapt to their environments, drew up a survival plan for their tribe, and built a city for over a hundred people in Minecraft Education.</p>
           <div class="pics">
             <figure><img src="img_mc_city.jpg" alt="A hillside town of wooden houses, stone stairs, and a waterfall built in Minecraft Education" loading="lazy"><figcaption>A mountain town shaped by the terrain and climate the group was given.</figcaption></figure>
-            <figure><img src="p2026f_city.jpg" alt="Sixth graders gathered around a screen showing their Minecraft build" loading="lazy"><figcaption>Gathering around a group's Minecraft build.</figcaption></figure>
+            <figure><img src="p2026f_city.jpg" alt="Sixth graders gathered around a screen showing their Minecraft build" loading="lazy"><figcaption>Sharing a build on a rolling screen while classmates ask questions.</figcaption></figure>
+            <figure class="span strip"><img src="p2026_plan.jpg" alt="A whiteboard with a compass-points routine of sticky notes on the left and a group's tribe design sheet for a cold mountain settlement on the right" loading="lazy"><figcaption>Left: a compass-points routine where classmates posted worries, hopes, needed information, and suggestions for the group's plan. Right: the group's survival plan for a cold mountain, with their Minecraft terrain.</figcaption></figure>
           </div>
         </li>
         <li class="proj">
           <span class="tag">2026 · Grade 6 · Summer</span>
-          <h3>Inventions That Carry Value</h3>
-          <p class="ko">가치-잇(IT)는 발명</p>
-          <p class="gist">Students argued through value dilemmas before designing inventions for real people.</p>
+          <h3>Value + IT: Inventions That Connect</h3>
+          <p class="ko">가치-잇(IT)는 발명 · 가치(value) + 잇는(connecting) + IT</p>
           <p class="desc">Students asked how values shape inventions, learned input–process–output by building micro:bit robots, then designed inventions for real people in their community, such as QR emergency-information tags for older adults.</p>
           <div class="pics">
-            <figure><img src="p2026_build.jpg" alt="Sixth graders assembling robot kits together at a shared table" loading="lazy"><figcaption>Figuring out unfamiliar parts from the manual.</figcaption></figure>
             <figure><img src="p2026_talk.jpg" alt="Four students discussing worksheets around a table" loading="lazy"><figcaption>Finding the values behind famous inventions.</figcaption></figure>
+            <figure><img src="c_inv_tinker.jpg" alt="Students at computers modeling a QR emergency tag in Tinkercad, with the design projected at the front" loading="lazy"><figcaption>Modeling QR emergency tags in Tinkercad for 3D printing.</figcaption></figure>
+          </div>
+          <p class="desc">Two students kept going in an after-school STEAM club I advised. Testing their QR tags, they found the codes rarely scanned in the dark and never under cloth, so they rebuilt the tags with NFC. In their comparison, NFC opened the emergency page 1.6 seconds faster and read every time in the dark and under cloth, where QR managed 20% and 0%. After visiting a fire station to interview two paramedics, who raised privacy and offline use, they began building an ESP32 reader that shows information stored on the device rather than on the tag.</p>
+          <div class="pics">
+            <figure><img src="c_inv_qr.jpg" alt="Rows of 3D-printed and stamped QR emergency tags on a table" loading="lazy"><figcaption>First prototypes: QR tags, stamped and 3D-printed.</figcaption></figure>
+            <figure><img src="c_inv_nfc.jpg" alt="An NFC keyring tag held near a smartphone beside a ruler" loading="lazy"><figcaption>Testing how far an NFC keyring can be from the phone.</figcaption></figure>
+            <figure><img src="c_inv_time.jpg" alt="A student timing how long a phone takes to open an emergency page, with a digital timer behind" loading="lazy"><figcaption>Timing how long each tag takes to open the emergency page.</figcaption></figure>
+            <figure><img src="c_inv_medic.jpg" alt="Two students interviewing a paramedic at a fire station" loading="lazy"><figcaption>Interviewing a paramedic at a local fire station about what responders actually need.</figcaption></figure>
           </div>
         </li>
         <li class="proj" id="gifted-algorithms">
-          <span class="tag">2026 · Gifted program, DNUE · Spring</span>
-          <h3>When Is a Greedy Choice a Good Strategy?</h3>
-          <p class="ko">영재교육원 알고리즘 탐구 수업</p>
-          <p class="gist">Students felt the need for an algorithm before they were given one, then worked out for themselves when greedy choices succeed and when they fail.</p>
-          <p class="desc">At Daegu National University of Education's gifted education center, I co-designed the year's informatics curriculum with fellow instructors and designed and taught its algorithm unit: 20 students over 12 sessions in Daegu and 6 over 8 in Gyeongbuk. Students worked through problems that grew too large to solve by hand, from robot paths to Kruskal's algorithm, tested strategies in simulations, coded in Python, and found the cases where greedy choices fail. <a href="https://prayer123333.my.canva.site/dahozletwgq" target="_blank" rel="noopener">Full portfolio →</a></p>
+          <span class="tag">2025–2026 · Gifted program, DNUE</span>
+          <h3>Gifted Informatics: Physical Computing and Algorithms</h3>
+          <p class="ko">대구교육대학교 영재교육원 정보 수업</p>
+          <p class="desc">At Daegu National University of Education's gifted education center, I co-designed the year's informatics curriculum with fellow instructors and taught two strands.</p>
+          <p class="desc"><b>Physical computing (16 sessions, 2025 and 2026).</b> Students first learned at their own pace on VIDTOMI, a microlearning platform I helped design: how to wire sensors and actuators to a Raspberry Pi and the Python they would need. Then they built devices in teams. The 2025 class was the setting for my <a href="#research">M.Ed. study</a>. In 2026, I added VIDTOMI's adaptive support: students who scored below 80 on a diagnostic test automatically received a personalized formative worksheet.</p>
+          <div class="pics">
+            <figure><img src="g_pc_setup.jpg" alt="A Raspberry Pi wired to a sensor and buzzer, with Python code on a small display and the class board open on a laptop" loading="lazy"><figcaption>A team's Raspberry Pi setup: sensor and buzzer wired, Python code on screen.</figcaption></figure>
+            <figure><img src="g_pc_wire.jpg" alt="A student wiring a breadboard connected to a Raspberry Pi" loading="lazy"><figcaption>Wiring an LED and buzzer on a breadboard.</figcaption></figure>
+            <figure class="span strip"><img src="g_pc_vidtomi.png" alt="Two VIDTOMI screens: AI feedback on a diagnostic test, and a student's scores rising from diagnostic to final formative assessment" loading="lazy"><figcaption>VIDTOMI's adaptive support. Left: AI feedback on one student's diagnostic test, flagging that the student could wire and code devices but struggled to predict what code would do (33%). Right: after a personalized worksheet, that skill rose to 83% and the total from 78 to 89.</figcaption></figure>
+          </div>
+          <p class="desc"><b>Algorithms (2026).</b> With 20 students over 12 sessions in Daegu and 6 over 8 in Gyeongbuk, we explored greedy algorithms, Prim's algorithm, recursion, sorting, and more. In the greedy unit, students worked through problems that grew too large to solve by hand, from robot paths to Kruskal's algorithm, tested strategies in simulations, coded in Python, and found the cases where greedy choices fail. <a href="https://prayer123333.my.canva.site/dahozletwgq" target="_blank" rel="noopener">Greedy unit portfolio →</a></p>
           <div class="pics">
             <figure><img class="fit" src="g_questions.jpg" alt="A board of sticky notes with students' questions about greedy algorithms" loading="lazy"><figcaption>Students' own questions after the robot path activity, which shaped the unit's inquiry question. Names removed.</figcaption></figure>
             <figure><img class="fit" src="g_sim.jpg" alt="An interactive simulation of greedy route-finding from Haenam to Seoul" loading="lazy"><figcaption>An interactive simulation that makes greedy route-finding visible one choice at a time.</figcaption></figure>
@@ -608,58 +634,37 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
           </div>
         </li>
         <li class="proj">
-          <span class="tag">2025 · Grade 1 · Winter</span>
-          <h3>Age Eight: Life Blooms with Imagination</h3>
-          <p class="ko">여덟 살, 상상으로 피어나는 인생은 아름다워</p>
-          <p class="gist">First graders turned stories from their own lives into team puppet shows.</p>
-          <p class="desc">First graders found stories in their own lives and imaginations, tried telling them through voice, movement, and pictures, and worked in teams to stage puppet shows.</p>
-          <div class="pics one">
-            <figure><img src="p2025w_puppet.jpg" alt="First graders sitting on the floor in a circle around their painted backdrop" loading="lazy"><figcaption>Making a backdrop and rehearsing the puppet show.</figcaption></figure>
-          </div>
-        </li>
-        <li class="proj">
-          <span class="tag">2025 · Grade 1 · Fall</span>
-          <h3>A Promise to Protect the Future</h3>
-          <p class="ko">미래를 지키는 약속</p>
-          <p class="gist">First graders tested what they could actually do for the planet, from reusing bottle caps to plogging.</p>
-          <p class="desc">First graders explored what they could do for the planet: sorting and reusing bottle caps, melting plastic into keyrings, a week of no-leftover lunches, and plogging around the neighborhood.</p>
+          <span class="tag">2025 · Grade 1 · Four projects</span>
+          <h3>A Year in First Grade</h3>
+          <p class="desc">That year I taught first grade, so the projects started from what seven-year-olds could see and touch.</p>
+          <ul class="mini">
+            <li><b>Treasure Hunt at Our School</b> (spring): exploring the school's people and places, then making class rules and a video tour.</li>
+            <li><b>Eolssu! Korea</b> (summer; <i>eolssu</i> is the cheer shouted along with Korean traditional music): finding what represents Korea, then running booths where each team let classmates try a tradition, from mask dance to name stamps.</li>
+            <li><b>A Promise to Protect the Future</b> (fall): reusing bottle caps, building shops from recycled materials, a week of no-leftover lunches, and plogging around the neighborhood.</li>
+            <li><b>Eight Years Old and Full of Stories</b> (winter): turning stories from their own lives into team puppet shows.</li>
+          </ul>
+          <p class="desc">Digital tools came in where they helped young children make things. Children drew imaginary animals, generated their own versions with AI, and compared the two to see whether their prompts had worked. When the music and shape activities in the textbook proved too hard for first graders, I built small web apps for them to practice with: a melody playground for choosing pitch and length, a shape playground, and an AI tool that turned what children had imagined and experienced into a script for their puppet show.</p>
           <div class="pics">
-            <figure><img src="p2025_caps.jpg" alt="First graders sorting a big pile of colorful bottle caps on the gym floor" loading="lazy"><figcaption>Sorting bottle caps for reuse.</figcaption></figure>
-            <figure><img src="p2025_sort.jpg" alt="Children holding bowls of sorted bottle caps together" loading="lazy"><figcaption>Comparing what each team collected.</figcaption></figure>
-          </div>
-        </li>
-        <li class="proj">
-          <span class="tag">2025 · Grade 1 · Summer</span>
-          <h3>Eolssu! Korea</h3>
-          <p class="ko">얼쑤! 대한민국</p>
-          <p class="gist">First graders explored what represents Korea and shared it at an expo they ran.</p>
-          <p class="desc">Students asked what represents Korea and what those symbols mean, explored how people live through clothing, food, hanok houses, and traditional games, then became "Korea ambassadors" and ran an expo for the school.</p>
-          <div class="pics one">
-            <figure><img src="p2025su_draw.jpg" alt="First graders kneeling around a large shared drawing on the floor" loading="lazy"><figcaption>A team drawing of Korean culture.</figcaption></figure>
-          </div>
-        </li>
-        <li class="proj">
-          <span class="tag">2025 · Grade 1 · Spring</span>
-          <h3>Treasure Hunt at Our School</h3>
-          <p class="ko">우리학교 보물찾기</p>
-          <p class="gist">New first graders learned their school by exploring it and making its rules their own.</p>
-          <p class="desc">New first graders explored the people and places of their school, created class symbols, and worked out the rules that keep school life safe and fun, ending with a video introducing their school.</p>
-          <div class="pics one">
-            <figure><img src="p2025sp_library.jpg" alt="First graders browsing picture books in the school library" loading="lazy"><figcaption>Learning how to use the school library.</figcaption></figure>
+            <figure><img src="g1_ai.jpg" alt="A first grader presenting in front of a screen showing imaginary animals drawn by children and generated by AI" loading="lazy"><figcaption>Comparing a drawn imaginary animal with an AI-generated one: did the prompt capture it?</figcaption></figure>
+            <figure><img src="g1_shop.jpg" alt="A cardboard bakery stall made by first graders from recycled materials, with handwritten price lists" loading="lazy"><figcaption>A bakery stall built from recycled materials, with a handwritten menu and prices.</figcaption></figure>
+            <figure><img src="g1_mask.jpg" alt="First graders waving colorful mask-dance sleeves at a booth they ran" loading="lazy"><figcaption>A mask-dance booth one team ran to share a Korean tradition.</figcaption></figure>
+            <figure><img src="g1_earth.jpg" alt="Two first graders presenting a poster on ways to protect the Earth to classmates" loading="lazy"><figcaption>Presenting "Ways to Protect the Earth" to classmates.</figcaption></figure>
           </div>
         </li>
         <li class="proj">
           <span class="tag">2024 · Grade 3 · Winter</span>
           <h3>Turn Down the Noise!</h3>
           <p class="ko">소리 프로젝트 · 소음을 줄이는 구조물 만들기</p>
-          <p class="gist">Students built noise-reducing structures and measured whether they worked.</p>
           <p class="desc">Starting from noise that bothered them at home and school, students asked why sound happens, how it travels, and when sound becomes noise. Then they built noise-reducing structures, such as quiet slippers for apartment floors, and tested them with a decibel meter.</p>
+          <div class="pics">
+            <figure><img src="p2024w_slippers.jpg" alt="A pair of handmade slippers layered with fleece and black foam to soften footsteps" loading="lazy"><figcaption>Quiet slippers for apartment floors, layered with fleece and foam.</figcaption></figure>
+            <figure><img src="p2024w_noise.jpg" alt="A tablet decibel meter reading 21.5 dB in front of a blue foam noise-reducing box built by students" loading="lazy"><figcaption>Measuring how much sound another group's foam box blocks.</figcaption></figure>
+          </div>
         </li>
         <li class="proj">
           <span class="tag">2024 · Grade 3 · Fall</span>
-          <h3>Introducing My Family in 2054</h3>
+          <h3>Meet My Family, Class of 2054</h3>
           <p class="ko">2054년, 나의 가족을 소개합니다!</p>
-          <p class="gist">Students traced how families change and imagined the families they hope for.</p>
           <p class="desc">Through the lens of change, students traced how family roles have shifted, imagined the families they hope for, and wrote about them so a reader could follow their experience.</p>
           <div class="pics one">
             <figure><img src="p2024f_wall.jpg" alt="Students reading a wall of their own questions on colored hexagon cards" loading="lazy"><figcaption>Students build the unit's question wall at the start.</figcaption></figure>
@@ -667,9 +672,8 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         </li>
         <li class="proj">
           <span class="tag">2024 · Grade 3 · Summer</span>
-          <h3>Let's Build It Together! A Future City for Everyone</h3>
+          <h3>A Future City for Everyone, Wild Neighbors Included</h3>
           <p class="ko">함께 만들어요! 모두를 위한 미래도시</p>
-          <p class="gist">Students designed transport and communication for a city shared by people, animals, and nature.</p>
           <p class="desc">Students traced how transportation and communication have changed daily life, tried out emerging technologies, and designed transport and communication devices for a future city where people, animals, and nature can live together, such as a device that keeps animals safe in wildlife corridors.</p>
           <div class="pics">
             <figure><img src="p2024su_drone.jpg" alt="Third graders flying small drones in the classroom" loading="lazy"><figcaption>Trying out future transportation.</figcaption></figure>
@@ -678,9 +682,8 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         </li>
         <li class="proj">
           <span class="tag">2024 · Grade 3 · Spring</span>
-          <h3>Our Story of Nam-gu, Daegu</h3>
+          <h3>Hometown Detectives: Nam-gu, Daegu</h3>
           <p class="ko">우리가 알아보는 대구 남구 이야기</p>
-          <p class="gist">Students mapped their hometown and read its stories for what they say about the community.</p>
           <p class="desc">Students drew the hometown they imagined, learned to locate key places on real maps, and read local folktales and heritage sites for what they say about the community.</p>
           <div class="pics">
             <figure><img src="p2024s_map.jpg" alt="Students gathered at a whiteboard covered in their neighborhood drawings" loading="lazy"><figcaption>Comparing each other's hometown maps.</figcaption></figure>
@@ -689,9 +692,8 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         </li>
         <li class="proj">
           <span class="tag">2023 · Grade 4 · Winter</span>
-          <h3>How Is Our Society Changing?</h3>
+          <h3>Society on Fast-Forward</h3>
           <p class="ko">사회 변화 프로젝트</p>
-          <p class="gist">Students studied an aging, digital, multicultural society and built tools to respond.</p>
           <p class="desc">Students investigated an aging society, the information age, and multiculturalism, graphed the trends, proposed policies, coded robots to help older adults, and ran a technology fair with generative AI and VR booths.</p>
           <div class="pics">
             <figure><img src="p2023_robot.jpg" alt="Fourth graders programming small robots on a floor map" loading="lazy"><figcaption>Programming a self-driving robot for rural seniors.</figcaption></figure>
@@ -702,7 +704,6 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
           <span class="tag">2023 · Grade 4 · Fall</span>
           <h3>City Lights, Village Starlight</h3>
           <p class="ko">도시의 불빛, 촌락의 별빛</p>
-          <p class="gist">When Gunwi joined Daegu, students explored how cities and villages depend on each other.</p>
           <p class="desc">When rural Gunwi County joined the city of Daegu in 2023, students asked how cities and villages depend on each other. They mapped each area's strengths, traded in a mock market, and designed better places to live in Minecraft.</p>
           <div class="pics one">
             <figure><img src="p2023f_map.jpg" alt="Two fourth graders placing sticky notes on a large map of Gunwi County" loading="lazy"><figcaption>Finding the centers of Gunwi County on the map.</figcaption></figure>
@@ -715,7 +716,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
 
     <section class="view" id="view-community" data-view="community" aria-label="Community" hidden>
       <h2 class="view-title">Learning together</h2>
-      <p class="lead2">Good teaching lasts when teachers learn from one another and pass it on. These are the communities where I have learned to design, question, and share lessons, and where my questions about technology took shape.</p>
+      <p class="lead2">Most of what I know about teaching, I learned from other teachers. These are the groups I have learned with, and where my questions about technology took shape.</p>
 
       <nav class="toc" aria-label="On this page"><p class="toc-label">On this page · click to jump</p><ol><li><button type="button" data-jump="cm-1">Designing lessons with colleagues</button></li><li><button type="button" data-jump="cm-2">CASD</button></li><li><button type="button" data-jump="cm-3">Sodam</button></li><li><button type="button" data-jump="cm-teach">Teaching Sodam</button></li><li><button type="button" data-jump="cm-4">Sodam's outreach</button></li><li><button type="button" data-jump="cm-5">AI SDGs hackathon</button></li><li><button type="button" data-jump="cm-6">House of Hope</button></li><li><button type="button" data-jump="cm-7">Gosan Library camps</button></li><li><button type="button" data-jump="cm-neulbom">Neulbom instructor training</button></li><li><button type="button" data-jump="cm-8">Sweden and Finland</button></li><li><button type="button" data-jump="cm-9">AI courseware and AIDT</button></li></ol></nav>
       <ol class="timeline">
@@ -725,7 +726,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
           <p class="gist">Every inquiry project I have taught since 2023 was designed with colleagues and reshaped by their questions.</p>
           <p class="desc">At my school, grade-level teams co-design four inquiry projects a year, present each plan to the whole faculty before teaching, and revise it in response to their questions. I design my team's projects and now also serve as grade-level lead; every project on my <a href="#classroom">Classroom</a> page went through this cycle. In 2026, our school was the first to host the Daegu Metropolitan Office of Education's Future School Lesson Sharing Day, where I presented one of these projects to teachers from across Daegu. Our team's lesson sharing received the district Superintendent's Award.</p>
           <div class="pics three">
-            <figure><img src="c_present.jpg" alt="Dayoung presenting the Inventions That Carry Value project to visiting teachers" loading="lazy"><figcaption>Presenting the project to teachers from across Daegu at the Future School Lesson Sharing Day, 2026.</figcaption></figure>
+            <figure><img src="c_present.jpg" alt="Dayoung presenting the Value + IT inventions project to visiting teachers" loading="lazy"><figcaption>Presenting the project to teachers from across Daegu at the Future School Lesson Sharing Day, 2026.</figcaption></figure>
             <figure><img src="c_qr3d.jpg" alt="3D-printed QR emergency information tags designed by students" loading="lazy"><figcaption>Students' 3D-printed QR emergency tags for older adults (sample information).</figcaption></figure>
             <figure><img src="c_meeting.jpg" alt="Teachers and school leaders in a planning meeting around a table" loading="lazy"><figcaption>A planning meeting with fifth- and sixth-grade teachers and school leaders.</figcaption></figure>
           </div>
@@ -775,7 +776,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         <li class="proj" id="cm-5">
           <span class="tag">AI X Moonshot · 2023</span>
           <h3>An AI SDGs hackathon for young innovators</h3>
-          <p class="gist">I co-designed a hackathon handbook so mentors could see and record how students were thinking, not only what they built.</p>
+          <p class="gist">I co-designed a hackathon handbook that had mentors record how students made their choices along the way.</p>
           <p class="desc">At the 2023 AI SDGs Camp, organized with WFUNA, CASD ran a hackathon for about 50 students in grades 4 to 6. I co-designed the handbook, coordinated Sodam's preservice teachers, and mentored teams. At each of five steps, mentors asked about students' choices and recorded their reasoning in a digital portfolio, an early version of the question I study now: how teachers can see the thinking behind students' work.</p>
           <div class="pics">
             <figure><img src="c_sdgs.jpg" alt="Three students holding SDG signs at the AI SDGs Camp photo wall" loading="lazy"><figcaption>Students at the AI SDGs Camp for youth innovators.</figcaption></figure>
@@ -811,7 +812,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         <li class="proj" id="cm-8">
           <span class="tag">Stockholm and Helsinki · December 2024</span>
           <h3>Learning from schools in Sweden and Finland</h3>
-          <p class="gist">Swedish schools taught me to ask what technology should help students do, not whether to use it.</p>
+          <p class="gist">A principal's slide titled "A turnaround" changed how I think about technology in classrooms.</p>
           <p class="desc">In December 2024, as a winner of the national Digital Education Research Competition, I joined a KERIS delegation visiting schools in Stockholm and Helsinki. At Hagsätraskolan, the principal opened with a slide titled "A turnaround": Sweden had moved from encouraging digital schoolwork to restricting it. He did not reject technology but urged using it only where it truly helps. I returned as AI Digital Textbooks were rolling out across Korea.</p>
           <div class="pics">
             <figure><img src="c_turnaround.jpg" alt="A principal presenting a slide titled A turnaround to visiting teachers" loading="lazy"><figcaption>Hagsätraskolan, Stockholm: the principal's slide, "A turnaround."</figcaption></figure>
@@ -861,7 +862,7 @@ blockquote footer { margin-top: 12px; font-size: 14px; color: var(--muted); }
         </div>
     </section>
 
-    <p class="foot">Last updated November 2026</p>
+    <p class="foot">Last updated December 2026</p>
   </main>
 </div>
 
